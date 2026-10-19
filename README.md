@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="assets/icon.png" width="112" height="112" alt="FeedS Browser" style="border-radius: 50%; object-fit: contain;" />
+  <img src="assets/logo.png" width="128" height="128" alt="FeedS Browser" style="object-fit: contain;" />
 
   # FeedS Browser
 
